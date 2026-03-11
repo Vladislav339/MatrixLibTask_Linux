@@ -1,0 +1,3 @@
+C:/Users/user/Desktop/MatrixLibTask _Linux/exe/build/CMakeFiles/matrix_user_exe.dir
+C:/Users/user/Desktop/MatrixLibTask _Linux/exe/build/CMakeFiles/edit_cache.dir
+C:/Users/user/Desktop/MatrixLibTask _Linux/exe/build/CMakeFiles/rebuild_cache.dir

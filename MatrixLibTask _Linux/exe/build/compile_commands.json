@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/user/Desktop/MatrixLibTask _Linux/exe/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\matrix_user_exe.dir\\main.cpp.obj /FdCMakeFiles\\matrix_user_exe.dir\\ /FS -c \"C:\\Users\\user\\Desktop\\MatrixLibTask _Linux\\exe\\main.cpp\"",
+  "file": "C:/Users/user/Desktop/MatrixLibTask _Linux/exe/main.cpp",
+  "output": "C:/Users/user/Desktop/MatrixLibTask _Linux/exe/build/CMakeFiles/matrix_user_exe.dir/main.cpp.obj"
+}
+]

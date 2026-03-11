@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/user/Desktop/MatrixLibTask _Linux/lib/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DMATH_DOUBLE_PREC_DEFINE -Dshared_matrixlib_EXPORTS -I\"C:\\Users\\user\\Desktop\\MatrixLibTask _Linux\\lib\" -I\"C:\\Users\\user\\Desktop\\MatrixLibTask _Linux\\lib\\build\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\shared-matrixlib.dir\\src\\Matrix.cpp.obj /FdCMakeFiles\\shared-matrixlib.dir\\ /FS -c \"C:\\Users\\user\\Desktop\\MatrixLibTask _Linux\\lib\\src\\Matrix.cpp\"",
+  "file": "C:/Users/user/Desktop/MatrixLibTask _Linux/lib/src/Matrix.cpp",
+  "output": "C:/Users/user/Desktop/MatrixLibTask _Linux/lib/build/CMakeFiles/shared-matrixlib.dir/src/Matrix.cpp.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/MatrixLibTask _Linux/lib/build",
+  "command": "C:\\PROGRA~2\\MICROS~2\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DMATH_DOUBLE_PREC_DEFINE -Dshared_matrixlib_EXPORTS -I\"C:\\Users\\user\\Desktop\\MatrixLibTask _Linux\\lib\" -I\"C:\\Users\\user\\Desktop\\MatrixLibTask _Linux\\lib\\build\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\shared-matrixlib.dir\\src\\c\\c_api.cpp.obj /FdCMakeFiles\\shared-matrixlib.dir\\ /FS -c \"C:\\Users\\user\\Desktop\\MatrixLibTask _Linux\\lib\\src\\c\\c_api.cpp\"",
+  "file": "C:/Users/user/Desktop/MatrixLibTask _Linux/lib/src/c/c_api.cpp",
+  "output": "C:/Users/user/Desktop/MatrixLibTask _Linux/lib/build/CMakeFiles/shared-matrixlib.dir/src/c/c_api.cpp.obj"
+}
+]
